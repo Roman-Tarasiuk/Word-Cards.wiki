@@ -57,11 +57,11 @@ OALD в назві - від Oxford Advanced Learner's Dictionary, оскільк
 
 ## 3.1. Формування словника
 
-![Редагування записів словника](http://i.imgur.com/31wAn0z.png)
+![Редагування записів словника](http://i.imgur.com/XhCQBG0.png)
 
 Мал. 4 - Редагування записів словника
 
-В браузері я відкриваю 5 вкладок:<br>
+В браузері я відкриваю 5 вкладок (див. Мал. 4):<br>
 1. https://translate.google.com.ua<br>
 2. http://www.lingvo.ua/uk<br>
 3. http://www.oxfordlearnersdictionaries.com/<br>
