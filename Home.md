@@ -3,7 +3,6 @@ Welcome to the OALD-Card wiki!
 Браузерна програма для вивчення англійських слів у формі карток.
 
 ![Інтерфейс програми](http://i.imgur.com/7G9iR7K.png)
-
 Мал. 1 - Інтерфейс програми
 
 OALD в назві - від Oxford Advanced Learner's Dictionary, оскільки інформація про слово (частина мови, транскрипція, аудіо-записи вимови) береться з Web-сайта http://www.oxfordlearnersdictionaries.com/.
@@ -13,7 +12,6 @@ OALD в назві - від Oxford Advanced Learner's Dictionary, оскільк
 Програма використовує підготовлений словник (в даній версії - у вигляді текстового файла) та завантажені аудіо-файли:
 
 ![Меню налаштувань програми](http://i.imgur.com/9bvzSPL.png)
-
 Мал. 2 - Меню налаштувань програми
 
 # 2. Підготовка до роботи
@@ -26,10 +24,9 @@ OALD в назві - від Oxford Advanced Learner's Dictionary, оскільк
 ## 2.2. В браузері Mozilla Firefox встановити Extension (Add-ons) 'Greasemonkey':
 
 ![Add-ond Greasemonkey](http://i.imgur.com/SVvmvjk.png)
-
 Мал. 3 - Встановлення Add-ond Greasemonkey
 
-(потрібне перезавантаження браузера)
+Після встановлення потрібне перезавантаження браузера.
 
 ## 2.3. Встановити скрипт OALD.user.js (з каталогу js) для сайту http://www.oxfordlearnersdictionaries.com/
 
@@ -63,7 +60,6 @@ OALD в назві - від Oxford Advanced Learner's Dictionary, оскільк
 ## 3.1. Формування словника
 
 ![Редагування записів словника](http://i.imgur.com/XhCQBG0.png)
-
 Мал. 4 - Редагування записів словника
 
 В браузері я відкриваю 5 вкладок (див. Мал. 4):<br>
