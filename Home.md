@@ -2,10 +2,10 @@ Welcome to the OALD-Card wiki!
 
 Браузерна програма для вивчення англійських слів у формі карток.
 
+OALD в назві - від Oxford Advanced Learner's Dictionary, оскільки інформація про слово (частина мови, транскрипція, аудіо-записи вимови) береться з Web-сайта http://www.oxfordlearnersdictionaries.com/.
+
 ![Інтерфейс програми](http://i.imgur.com/7G9iR7K.png)
 Мал. 1 - Інтерфейс програми
-
-OALD в назві - від Oxford Advanced Learner's Dictionary, оскільки інформація про слово (частина мови, транскрипція, аудіо-записи вимови) береться з Web-сайта http://www.oxfordlearnersdictionaries.com/.
 
 # 1. Принцип роботи
 
