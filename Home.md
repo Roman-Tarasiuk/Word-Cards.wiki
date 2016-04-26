@@ -55,6 +55,13 @@ OALD в назві - від Oxford Advanced Learner's Dictionary, оскільк
 
 Встановлювати по аналогії до OALD.user.js, в полях 'Name' і 'Namespace' вписати 'ABBYY'
 
+### 2.3.2. Встановити скрипт Google_Translator.user.js (з каталогу js) для сайту https://translate.google.com.ua/
+
+Даний скрипт
+- забезпечує виділення поля вводу одним кліком в Mozilla Firefox і Google Chrome
+
+Встановлювати по аналогії до OALD.user.js, в полях 'Name' і 'Namespace' вписати 'Google Translate' і 'google.com'
+
 # 3. Робота з програмою
 
 ## 3.1. Формування словника
