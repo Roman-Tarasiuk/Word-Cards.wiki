@@ -4,7 +4,7 @@ Welcome to the OALD-Card wiki!
 
 OALD в назві - від Oxford Advanced Learner's Dictionary, оскільки інформація про слово (частина мови, транскрипція, аудіо-записи вимови) береться з Web-сайта http://www.oxfordlearnersdictionaries.com/.
 
-![Інтерфейс програми](http://i.imgur.com/7G9iR7K.png)
+![Інтерфейс програми](http://i.imgur.com/5Q6Gyhi.png)
 Мал. 1 - Інтерфейс програми
 
 # 1. Принцип роботи
