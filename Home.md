@@ -112,7 +112,7 @@ Welcome to the Word Cards wiki!
 
 # 4. Інше
 
-Можна завантажити 'DemoVocabulary.rar' для ознайомлення з форматуванням.
+Можна завантажити 'DemoVocabulary.rar' з проекту https://github.com/TRM79-Temp/OALD-Card-DemoArch для ознайомлення з форматуванням.
 
 Для Google Chrome замість Greasemonkey можна встановити CJS (Custom JavaScript for websites) і включити в ньому jQuery 2 для цих скриптів. Також у зв'язку з можливими певними приколами у роботі діалогових вікон Save As в Google Chrome перед використанням скрипта OALD.user.js рекомендовано зберегти будь-який файл з Інтернету (наприклад, якийсь малюнок) у каталог Audio/Ogg/
 
